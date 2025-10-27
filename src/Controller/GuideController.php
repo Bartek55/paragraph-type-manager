@@ -78,9 +78,6 @@ class GuideController extends ControllerBase {
       'description' => [
         '#markup' => '<p class="description">' . $this->t('A comprehensive tool for managing paragraph types across Drupal 10 and 11 environments. Selectively export and import paragraph types with all related configuration through both Admin UI and Drush commands.') . '</p>',
       ],
-      'author' => [
-        '#markup' => '<p><strong>Author:</strong> Bartek Trociuk | <strong>Repository:</strong> <a href="https://github.com/Bartek55/paragraph-type-manager" target="_blank" rel="noopener">github.com/Bartek55/paragraph-type-manager</a></p>',
-      ],
     ];
 
     // Quick stats.
