@@ -448,4 +448,3 @@ If you find this module helpful, please give it a star on GitHub! It helps other
 ---
 
 **Made with ❤️ by Bartek Trociuk**
-
