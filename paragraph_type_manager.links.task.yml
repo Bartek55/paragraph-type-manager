@@ -1,0 +1,20 @@
+# Task links (tabs) for Paragraph Type Manager
+
+paragraph_type_manager.guide_tab:
+  route_name: paragraph_type_manager.guide
+  base_route: paragraph_type_manager.guide
+  title: 'Guide'
+  weight: 0
+
+paragraph_type_manager.export_tab:
+  route_name: paragraph_type_manager.export
+  base_route: paragraph_type_manager.guide
+  title: 'Export Paragraph Types'
+  weight: 1
+
+paragraph_type_manager.import_tab:
+  route_name: paragraph_type_manager.import
+  base_route: paragraph_type_manager.guide
+  title: 'Import Paragraph Types'
+  weight: 2
+

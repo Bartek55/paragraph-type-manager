@@ -1,0 +1,361 @@
+/**
+ * @file
+ * Admin styling for Paragraph Type Manager.
+ */
+
+/* Header Section */
+.paragraph-manager-header {
+  margin-bottom: 2em;
+  padding: 1.5em;
+  background: #f8f9fa;
+  border-left: 4px solid #0074bd;
+}
+
+.paragraph-manager-header h2 {
+  margin-top: 0;
+  color: #0074bd;
+}
+
+.paragraph-manager-header .description {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Stats Section */
+.paragraph-manager-stats {
+  padding: 1em 1.5em;
+  margin: 1.5em 0;
+  border-left: 4px solid #77b259;
+}
+
+/* Quick Actions */
+.paragraph-manager-actions {
+  margin: 2em 0;
+  padding: 1.5em;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.paragraph-manager-actions h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.paragraph-manager-actions .action-links {
+  list-style: none;
+  padding: 0;
+  margin: 1em 0 0 0;
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+.paragraph-manager-actions .action-links li {
+  margin: 0;
+}
+
+.paragraph-manager-actions .action-links a {
+  display: inline-block;
+  padding: 0.75em 1.5em;
+  background: #0074bd;
+  color: #fff !important;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.paragraph-manager-actions .action-links a:hover {
+  background: #005a9c;
+}
+
+/* Guide Sections */
+.paragraph-manager-guide {
+  margin-top: 2em;
+}
+
+.paragraph-manager-guide details {
+  margin-bottom: 1em;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.paragraph-manager-guide details summary {
+  padding: 1em 1.5em;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: 600;
+  background: #f8f9fa;
+  border-radius: 4px;
+  user-select: none;
+}
+
+.paragraph-manager-guide details summary:hover {
+  background: #e9ecef;
+}
+
+.paragraph-manager-guide details[open] summary {
+  border-bottom: 1px solid #ddd;
+  border-radius: 4px 4px 0 0;
+}
+
+.guide-section {
+  padding: 1.5em;
+  line-height: 1.7;
+}
+
+.guide-section h4 {
+  color: #0074bd;
+  margin-top: 1.5em;
+  margin-bottom: 0.75em;
+  padding-bottom: 0.5em;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.guide-section h4:first-child {
+  margin-top: 0;
+}
+
+.guide-section h5 {
+  color: #333;
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+}
+
+.guide-section ul,
+.guide-section ol {
+  margin: 0.75em 0 1.5em 0;
+  padding-left: 2em;
+}
+
+.guide-section li {
+  margin: 0.5em 0;
+}
+
+.guide-section p {
+  margin: 0.75em 0;
+}
+
+/* Code Blocks */
+.guide-section pre {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-left: 4px solid #0074bd;
+  padding: 1em;
+  overflow-x: auto;
+  border-radius: 4px;
+  margin: 1em 0;
+}
+
+.guide-section code {
+  background: #f8f9fa;
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 0.9em;
+  color: #d63384;
+}
+
+.guide-section pre code {
+  background: transparent;
+  padding: 0;
+  color: #333;
+  display: block;
+  line-height: 1.5;
+}
+
+/* Help Text */
+.help-text {
+  color: #6c757d;
+  font-size: 0.95em;
+  font-style: italic;
+  margin: 0.25em 0 0.75em 0;
+}
+
+/* Command Examples */
+.command-example {
+  margin: 1.5em 0;
+  padding: 1em;
+  background: #f8f9fa;
+  border-radius: 4px;
+  border-left: 4px solid #28a745;
+}
+
+.command-example h5 {
+  color: #28a745;
+  margin-top: 0;
+}
+
+/* Workflow Steps */
+.workflow-step {
+  margin: 2em 0;
+  padding: 1.5em;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.workflow-step h5 {
+  color: #0074bd;
+  margin-top: 0;
+  padding-bottom: 0.5em;
+  border-bottom: 2px solid #e9ecef;
+}
+
+/* Config Types */
+.config-type {
+  margin: 1.5em 0;
+  padding: 1em;
+  background: #f8f9fa;
+  border-left: 4px solid #6610f2;
+  border-radius: 0 4px 4px 0;
+}
+
+.config-type h5 {
+  color: #6610f2;
+  margin-top: 0;
+}
+
+.config-type code {
+  background: #fff;
+  border: 1px solid #dee2e6;
+}
+
+/* Troubleshooting Items */
+.troubleshooting-item {
+  margin: 1.5em 0;
+  padding: 1em 1em 1em 1.5em;
+  background: #fff3cd;
+  border-left: 4px solid #ffc107;
+  border-radius: 0 4px 4px 0;
+}
+
+.troubleshooting-item h5 {
+  color: #856404;
+  margin-top: 0;
+}
+
+/* Messages */
+.guide-section .messages {
+  margin: 1.5em 0;
+  padding: 1em 1.5em;
+  border-radius: 4px;
+}
+
+.guide-section .messages ul {
+  margin: 0.5em 0 0 0;
+}
+
+.guide-section .messages--status {
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+  border-left: 4px solid #28a745;
+  color: #155724;
+}
+
+.guide-section .messages--warning {
+  background-color: #fff3cd;
+  border-color: #ffeaa7;
+  border-left: 4px solid #ffc107;
+  color: #856404;
+}
+
+/* Import from Archive Button */
+.import-archive-button {
+  display: inline-block;
+  margin: 1.5em 0;
+  padding: 1em 2em;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff !important;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.05em;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(102, 126, 234, 0.3);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.import-archive-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(102, 126, 234, 0.4);
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.import-archive-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(102, 126, 234, 0.3);
+}
+
+.import-archive-button::before {
+  content: '📦 ';
+  margin-right: 0.5em;
+}
+
+.import-options-container {
+  margin: 2em 0;
+  padding: 1.5em;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.import-options-container h3 {
+  margin-top: 0;
+  color: #667eea;
+}
+
+.import-option-divider {
+  margin: 2em 0;
+  text-align: center;
+  position: relative;
+}
+
+.import-option-divider::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: #dee2e6;
+}
+
+.import-option-divider span {
+  background: #fff;
+  padding: 0.5em 1em;
+  position: relative;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .paragraph-manager-actions .action-links {
+    flex-direction: column;
+  }
+  
+  .paragraph-manager-actions .action-links li {
+    width: 100%;
+  }
+  
+  .paragraph-manager-actions .action-links a {
+    display: block;
+    text-align: center;
+  }
+  
+  .guide-section pre {
+    font-size: 0.85em;
+  }
+  
+  .import-archive-button {
+    display: block;
+    width: 100%;
+  }
+}
+

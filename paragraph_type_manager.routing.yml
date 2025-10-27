@@ -1,0 +1,24 @@
+paragraph_type_manager.guide:
+  path: '/admin/config/development/paragraph-type-manager'
+  defaults:
+    _controller: '\Drupal\paragraph_type_manager\Controller\GuideController::guide'
+    _title: 'Paragraph Type Manager Guide'
+  requirements:
+    _permission: 'access administration pages'
+
+paragraph_type_manager.export:
+  path: '/admin/config/development/paragraph-type-manager/export'
+  defaults:
+    _form: '\Drupal\paragraph_type_manager\Form\ParagraphTypeExportForm'
+    _title: 'Export Paragraph Types'
+  requirements:
+    _permission: 'export configuration'
+
+paragraph_type_manager.import:
+  path: '/admin/config/development/paragraph-type-manager/import'
+  defaults:
+    _form: '\Drupal\paragraph_type_manager\Form\ParagraphTypeImportForm'
+    _title: 'Import Paragraph Types'
+  requirements:
+    _permission: 'import configuration'
+

@@ -1,0 +1,12 @@
+# Author: Bartek Trociuk
+name: 'Paragraph Type Manager'
+type: module
+description: 'Provides selective export/import of paragraph types and their configuration.'
+core_version_requirement: ^10 || ^11
+package: 'Configuration'
+project: 'paragraph_type_manager'
+project_link: 'https://github.com/Bartek55/paragraph-type-manager'
+dependencies:
+  - paragraphs:paragraphs
+  - drupal:config
+

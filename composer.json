@@ -1,0 +1,14 @@
+{
+  "name": "drupal/paragraph_type_manager",
+  "description": "Provides selective export/import of paragraph types and their configuration.",
+  "type": "drupal-custom-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "drupal/core": "^10.0 || ^11.0",
+    "drupal/paragraphs": "^1.16"
+  },
+  "require-dev": {
+    "drush/drush": "^11 || ^12 || ^13"
+  }
+}
+

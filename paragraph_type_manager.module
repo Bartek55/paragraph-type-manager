@@ -1,0 +1,16 @@
+<?php
+
+/**
+ * @file
+ * Main module file for Paragraph Type Manager.
+ */
+
+/**
+ * Implements hook_cron().
+ */
+function paragraph_type_manager_cron() {
+  // Clean up archives older than 24 hours.
+  $config_manager = \Drupal::service('paragraph_type_manager.config_manager');
+  $config_manager->cleanupOldArchives(86400);
+}
+

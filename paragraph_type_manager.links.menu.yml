@@ -1,0 +1,7 @@
+paragraph_type_manager.guide:
+  title: 'Paragraph Type Manager'
+  route_name: paragraph_type_manager.guide
+  parent: system.admin_config_development
+  description: 'Manage paragraph types export and import with guide, examples, and tabs for easy navigation.'
+  weight: 10
+

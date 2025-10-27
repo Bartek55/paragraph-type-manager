@@ -1,0 +1,19 @@
+services:
+  paragraph_type_manager.config_manager:
+    class: Drupal\paragraph_type_manager\ParagraphTypeConfigManager
+    arguments:
+      - '@entity_type.manager'
+      - '@config.factory'
+      - '@config.storage'
+      - '@config.storage.sync'
+      - '@config.manager'
+      - '@file_system'
+      - '@logger.factory'
+  
+  paragraph_type_manager.commands:
+    class: Drupal\paragraph_type_manager\Commands\ParagraphTypeCommands
+    arguments:
+      - '@paragraph_type_manager.config_manager'
+    tags:
+      - { name: drush.command }
+
